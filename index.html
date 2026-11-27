@@ -1,0 +1,329 @@
+﻿<!doctype html>
+<html lang="fr" data-theme="nord">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<script>
+try {
+  var t = localStorage.getItem("theme");
+  if (t === "business" || t === "nord") {
+    document.documentElement.setAttribute("data-theme", t);
+    document.querySelector('meta[name="color-scheme"]').content = (t === "business") ? "dark" : "light";
+  }
+} catch (e) {}
+</script>
+<meta name="description" content="Portfolio de Lucas Assié, étudiant en 3e année de BUT Informatique Parcours C (AGED), à la recherche d'un stage de fin d'études en Data et candidat en Master MIAGE.">
+<title>Lucas Assié · Portfolio BUT Informatique (Parcours AGED)</title>
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Lucas Assié · Portfolio BUT Informatique (Parcours AGED)">
+<meta property="og:description" content="Portfolio de Lucas Assié, étudiant en 3e année de BUT Informatique Parcours C (AGED), à la recherche d'un stage de fin d'études en Data et candidat en Master MIAGE.">
+<meta property="og:image" content="images/photoLucas.jpeg">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="index.html">Lucas Assié<span>.</span></a>
+    <button hidden class="menu-toggle" aria-expanded="false" aria-controls="navigation" type="button">Menu</button>
+    <nav id="navigation" aria-label="Navigation principale">
+      <a href="#profil">Profil</a>
+      <a href="#realisations">Réalisations</a>
+      <a href="#competences">Compétences</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <label class="swap swap-rotate" aria-label="Basculer entre le thème clair et le thème sombre">
+      <!-- this hidden checkbox controls the state -->
+      <input type="checkbox" class="theme-controller" value="business" />
+
+      <!-- sun icon -->
+      <svg
+        class="swap-off h-10 w-10 fill-current"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24">
+        <path
+          d="M5.64,17l-.71.71a1,1,0,0,0,0,1.41,1,1,0,0,0,1.41,0l.71-.71A1,1,0,0,0,5.64,17ZM5,12a1,1,0,0,0-1-1H3a1,1,0,0,0,0,2H4A1,1,0,0,0,5,12Zm7-7a1,1,0,0,0,1-1V3a1,1,0,0,0-2,0V4A1,1,0,0,0,12,5ZM5.64,7.05a1,1,0,0,0,.7.29,1,1,0,0,0,.71-.29,1,1,0,0,0,0-1.41l-.71-.71A1,1,0,0,0,4.93,6.34Zm12,.29a1,1,0,0,0,.7-.29l.71-.71a1,1,0,1,0-1.41-1.41L17,5.64a1,1,0,0,0,0,1.41A1,1,0,0,0,17.66,7.34ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm-9,8a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V20A1,1,0,0,0,12,19ZM18.36,17A1,1,0,0,0,17,18.36l.71.71a1,1,0,0,0,1.41,0,1,1,0,0,0,0-1.41ZM12,6.5A5.5,5.5,0,1,0,17.5,12,5.51,5.51,0,0,0,12,6.5Zm0,9A3.5,3.5,0,1,1,15.5,12,3.5,3.5,0,0,1,12,15.5Z" />
+      </svg>
+
+      <!-- moon icon -->
+      <svg
+        class="swap-on h-10 w-10 fill-current"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24">
+        <path
+          d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Zm-9.5,6.69A8.14,8.14,0,0,1,7.08,5.22v.27A10.15,10.15,0,0,0,17.22,15.63a9.79,9.79,0,0,0,2.1-.22A8.11,8.11,0,0,1,12.14,19.73Z" />
+      </svg>
+    </label>
+  </div>
+</header>
+
+<main id="contenu">
+  <div class="hero-band">
+    <div class="wrap">
+      <div class="hero" id="profil">
+        <div>
+          <span class="hero-badge"><span class="live-dot" aria-hidden="true"></span>BUT3 Informatique · Parcours C (AGED) · Recherche stage Data</span>
+          <h1>Lucas Assié<br>Stage Data &amp; Master MIAGE</h1>
+          <p class="lead">Étudiant en 3e année de BUT Informatique (Administration, Gestion et Exploitation des Données), je suis actuellement à la recherche de mon stage de fin d'études en Data. Fort de mon expérience chez Airbus (pôle <em>Security for Cloud</em>) et de mes compétences en bases de données (PostgreSQL, AWS RDS, MongoDB, Alteryx, Tableau), je souhaite intégrer un Master MIAGE à la rentrée 2027.</p>
+          <div class="stack-strip" aria-label="Technologies, langages et outils principaux">
+            <span class="tag tag-accent">PostgreSQL</span>
+            <span class="tag tag-accent">AWS RDS &amp; Lambda</span>
+            <span class="tag tag-accent">AWS CDK (TypeScript)</span>
+            <span class="tag tag-accent">MongoDB &amp; Oracle SQL</span>
+            <span class="tag">SQL &amp; PL/SQL</span>
+            <span class="tag">Python</span>
+            <span class="tag">Java &amp; JavaScript</span>
+            <span class="tag">Alteryx &amp; Tableau</span>
+            <span class="tag">Git · GitHub · Linux</span>
+            <span class="tag">Jira · Scrum &amp; Kanban</span>
+          </div>
+          <div class="actions">
+            <a class="button" href="#realisations">Voir mes réalisations</a>
+            <a class="button-secondary" href="#contact">Me contacter</a>
+            <a class="button-secondary" href="documents/CV_stage_LucasAssie.pdf" target="_blank" rel="noopener" download="CV_Lucas_Assie.pdf">CV Classique (PDF)</a>
+            <a class="button-secondary" href="documents/CV_stage_ATS.pdf" target="_blank" rel="noopener" download="CV_Lucas_Assie_ATS.pdf">CV ATS (PDF)</a>
+          </div>
+        </div>
+
+        <aside class="intro-aside" aria-label="Mon profil en bref">
+          <img class="portrait" src="images/photoLucas.jpeg" alt="Portrait de Lucas Assié">
+          <p><span class="label">Formation</span>BUT Informatique · Parcours C (AGED) · 2024–2027</p>
+          <p><span class="label">Recherche actuelle</span>Stage de fin d'études en Data</p>
+          <p><span class="label">Expérience clé</span>Stage « Security for Cloud » · Airbus (juin 2026)</p>
+          <p><span class="label">Objectif</span>Intégrer un Master MIAGE (rentrée 2027)</p>
+          <p><span class="label">Mobilité</span>Tarn (81) · Permis B - Voiture</p>
+          <p><span class="label">Langues</span>Anglais B1+ · Espagnol A2</p>
+          <p><span class="label">CV (PDF)</span><a href="documents/CV_stage_LucasAssie.pdf" target="_blank" rel="noopener" download="CV_Lucas_Assie.pdf">Version classique</a> · <a href="documents/CV_stage_ATS.pdf" target="_blank" rel="noopener" download="CV_Lucas_Assie_ATS.pdf">Version ATS</a></p>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap">
+      <section id="realisations" class="reveal">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Preuves &amp; projets</p>
+            <h2>Mes réalisations</h2>
+          </div>
+          <p>Trois réalisations de niveau 3 articulant SAÉ universitaires (IUT) et expérience industrielle chez Airbus.</p>
+        </div>
+
+        <div class="projects">
+          <article class="project">
+            <div class="project-top">
+              <span class="project-code">C4 · Niveau 3</span>
+              <span class="number">01</span>
+            </div>
+            <div class="project-body">
+              <h3>Gestion de bases de données (Local &amp; Cloud)</h3>
+              <p>De BioTrace LIMS, Alteryx et Tableau à l'IUT jusqu'à la migration DynamoDB vers PostgreSQL sur AWS RDS chez Airbus via AWS CDK, jetons IAM et fonctions Lambda Python.</p>
+              <div class="tags">
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">AWS CDK</span>
+                <span class="tag">Lambda Python</span>
+                <span class="tag">Alteryx &amp; Tableau</span>
+              </div>
+              <div class="project-footer">
+                <span class="note">S3 à S6 · Gérer</span>
+                <a class="card-link" href="realisation-1.html">Découvrir <span class="card-arrow" aria-hidden="true">&rarr;</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-top">
+              <span class="project-code">C5 · Niveau 3</span>
+              <span class="number">02</span>
+            </div>
+            <div class="project-body">
+              <h3>Pilotage itératif et intégration Cloud dans le SI</h3>
+              <p>Pilotage opérationnel en Scrum à l'IUT et intégration d'un socle IaC réutilisable dans le SI d'Airbus sous Jira/Kanban, avec analyse d'impact (<code>npx cdk diff</code>) et 60 règles <code>cscp-rds</code>.</p>
+              <div class="tags">
+                <span class="tag">Scrum &amp; Kanban</span>
+                <span class="tag">Jira</span>
+                <span class="tag">Security by Design</span>
+                <span class="tag">npx cdk diff</span>
+              </div>
+              <div class="project-footer">
+                <span class="note">S3 à S6 · Conduire</span>
+                <a class="card-link" href="realisation-2.html">Découvrir <span class="card-arrow" aria-hidden="true">&rarr;</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-top">
+              <span class="project-code">C6 · Niveau 3</span>
+              <span class="number">03</span>
+            </div>
+            <div class="project-body">
+              <h3>Collaboration et conduite du changement à l'international</h3>
+              <p>Coordination en SAÉ (et Nuit de l'Informatique 2026) puis intégration dans une équipe Airbus France–Inde–Allemagne : revues techniques en anglais, partage de veille et guides de référence.</p>
+              <div class="tags">
+                <span class="tag">Anglais technique</span>
+                <span class="tag">Équipe internationale</span>
+                <span class="tag">Knowledge Share</span>
+                <span class="tag">Guides SI</span>
+              </div>
+              <div class="project-footer">
+                <span class="note">S3 à S6 · Collaborer</span>
+                <a class="card-link" href="realisation-3.html">Découvrir <span class="card-arrow" aria-hidden="true">&rarr;</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div class="band band-tinted">
+    <div class="wrap">
+      <section id="competences" class="reveal">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Référentiel BUT · Parcours AGED</p>
+            <h2>Mes compétences</h2>
+          </div>
+          <p>Les trois compétences de niveau 3 visées en 3e année et les réalisations qui en apportent la preuve.</p>
+        </div>
+
+        <div class="competency-list">
+          <article class="competency" id="c4">
+            <div class="code-badge">
+              <span class="code">C4</span>
+              <span class="code-level">Niveau 3</span>
+            </div>
+            <div>
+              <h3>Gérer des données de l'information</h3>
+              <p>Je conçois des schémas relationnels et NoSQL (PostgreSQL, Oracle SQL, MongoDB), j'exploite des flux décisionnels (Alteryx, Tableau, Twig) et j'industrialise des bases PostgreSQL sur AWS RDS conformes au RGPD et aux standards de sécurité, avec une architecture serverless éco-conçue (Lambda Python, jetons IAM de 15 min, triggers PL/pgSQL).</p>
+              <a class="inline-cta" href="realisation-1.html#competences">Voir la réalisation et les preuves associées &rarr;</a>
+              <details>
+                <summary>Attendus du BUT (Niveau 3) et analyse de ma progression</summary>
+                <p>Pour la compétence <strong>Gérer</strong>, le <strong>Niveau 3</strong> (<em>Administrer une base de données, concevoir et réaliser des systèmes d'informations décisionnels</em>) est atteint. Mes réalisations démontrent ma capacité à capturer et stocker des ensembles volumineux et complexes de données hétérogènes au format structuré et JSON (<strong>AC34.01</strong>), à préparer et extraire les données de manière sécurisée sans mot de passe statique (<strong>AC34.02</strong>), ainsi qu'à mettre en production et optimiser le système de gestion de données grâce à une infrastructure modulaire réduisant de 85 % le temps de déploiement (<strong>AC34.04</strong>).</p>
+                <p>Cette démarche s'appuie sur le respect strict des réglementations sur la vie privée, la conformité RGPD et le principe du moindre privilège (<strong>CE4.01</strong>), la prise en compte des enjeux économiques, sociétaux et écologiques via une architecture serverless à la demande et l'autoscaling (<strong>CE4.02</strong>), ainsi que la garantie de la cohérence et de la qualité des données au travers du modèle relationnel et des 60 règles internes <code>cscp-rds</code> (<strong>CE4.05</strong>). J'ai ainsi franchi un cap majeur en passant de l'administration manuelle de bases locales à l'IUT à l'industrialisation d'une base relationnelle Cloud automatisée par le code.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="competency" id="c5">
+            <div class="code-badge">
+              <span class="code">C5</span>
+              <span class="code-level">Niveau 3</span>
+            </div>
+            <div>
+              <h3>Conduire un projet</h3>
+              <p>Je pilote des projets selon les méthodes Agiles (Scrum et Kanban sous Jira) et j'intègre des solutions d'infrastructure Cloud dans le système d'information existant (VPC, groupes de sécurité, IAM) en anticipant les risques opérationnels via une analyse d'impact systématique (<code>npx cdk diff</code>).</p>
+              <a class="inline-cta" href="realisation-2.html#competences">Voir la réalisation et les preuves associées &rarr;</a>
+              <details>
+                <summary>Attendus du BUT (Niveau 3) et analyse de ma progression</summary>
+                <p>Pour la compétence <strong>Conduire</strong>, le <strong>Niveau 3</strong> (<em>Participer à la conception et à la mise en œuvre d'un projet système d'information</em>) est atteint. J'ai mesuré les impacts technologiques, opérationnels et financiers du passage de DynamoDB vers RDS (<strong>AC35.01</strong>), intégré un modèle IaC réutilisable dans l'écosystème VPC et IAM d'Airbus via Jira et les rituels Agiles (<strong>AC35.02</strong>), et adapté le système d'information aux exigences <em>Security by Design</em> sans interruption de service ni perte de données (<strong>AC35.03</strong>).</p>
+                <p>Tout au long du projet, j'ai assuré une communication structurée avec les différents acteurs via des tickets et des documentations normées en anglais (<strong>CE5.01</strong>), veillé au respect des règles juridiques et des normes internes <code>cscp-rds</code> (<strong>CE5.02</strong>), sensibilisé à une gestion éthique, responsable, durable et interculturelle (<strong>CE5.03</strong>) et adopté une démarche proactive, créative et critique à travers la recherche de failles via RootMe et le refactoring du code (<strong>CE5.04</strong>). Cette expérience m'a fait comprendre comment un projet technique s'inscrit dans la gouvernance globale d'une grande organisation.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="competency" id="c6">
+            <div class="code-badge">
+              <span class="code">C6</span>
+              <span class="code-level">Niveau 3</span>
+            </div>
+            <div>
+              <h3>Collaborer au sein d'une équipe informatique</h3>
+              <p>Je coordonne des équipes étudiantes (SAÉ, Nuit de l'Informatique 2026) et j'exerce un leadership technique et documentaire en anglais (B1+) au sein d'une équipe internationale (France, Inde, Allemagne) : animation de revues techniques, partage de veille et rédaction de guides d'adoption.</p>
+              <a class="inline-cta" href="realisation-3.html#competences">Voir la réalisation et les preuves associées &rarr;</a>
+              <details>
+                <summary>Attendus du BUT (Niveau 3) et analyse de ma progression</summary>
+                <p>Pour la compétence <strong>Collaborer</strong>, le <strong>Niveau 3</strong> (<em>Manager une équipe informatique</em>) est atteint à travers un rôle de leadership technique et documentaire. J'ai organisé et partagé une veille technologique et informationnelle lors des sessions <em>Knowledge Share</em>, PrismaCloud et IaC ainsi que par la restitution documentaire (<strong>AC36.01</strong>), guidé la conduite du changement lors de la transition vers PostgreSQL et l'IaC au moyen de guides et de schémas standardisés (<strong>AC36.03</strong>), et accompagné le management de projet informatique via les rituels Agiles et les revues de sprint (<strong>AC36.04</strong>).</p>
+                <p>J'ai inscrit cette démarche au sein d'une équipe pluridisciplinaire et internationale (<strong>CE6.01</strong>), accompagné concrètement la mise en œuvre des évolutions d'infrastructure (<strong>CE6.02</strong>) et développé une communication orale et écrite rigoureuse, efficace et collaborative en anglais, soutenue par une capacité de synthèse et une écoute active (<strong>CE6.04</strong>). Alors que mes expériences précédentes se limitaient à des groupes de 4 à 5 étudiants, j'ai appris à collaborer à l'échelle d'une équipe internationale.</p>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap">
+      <section id="parcours" class="reveal">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Trajectoire</p>
+            <h2>Mon parcours et ma progression</h2>
+          </div>
+          <p>Une montée en compétence progressive de l'IUT vers l'ingénierie Cloud et le pilotage des systèmes d'information.</p>
+        </div>
+
+        <div class="journey">
+          <div class="panel">
+            <p class="eyebrow">Expériences</p>
+            <h3>Du BUT Informatique à l'entreprise</h3>
+            <p>Après un Baccalauréat Général avec mention Bien (2024), j'ai intégré le BUT Informatique Parcours C (AGED) à l'IUT (2024–2027) par attrait pour l'architecture des données et le développement. Mon stage au sein du pôle <em>Security for Cloud</em> d'Airbus (Blagnac, achevé en juin 2026) a confirmé ma capacité à livrer des infrastructures industrielles sécurisées et documentées.</p>
+          </div>
+          <div class="panel">
+            <p class="eyebrow">Perspectives</p>
+            <h3>Stage Data &amp; objectif Master MIAGE</h3>
+            <p>Je recherche actuellement mon <strong>stage de fin d'études en Data</strong> pour mettre mon esprit d'analyse et ma maîtrise des bases de données (PostgreSQL, AWS RDS, MongoDB, Oracle SQL, Alteryx, Tableau) au service d'une entreprise, avant d'intégrer un <strong>Master MIAGE à la rentrée 2027</strong>.</p>
+            <div class="actions">
+              <a class="button-secondary" href="documents/CV_stage_LucasAssie.pdf" target="_blank" rel="noopener" download="CV_Lucas_Assie.pdf">CV Classique (PDF)</a>
+              <a class="button-secondary" href="documents/CV_stage_ATS.pdf" target="_blank" rel="noopener" download="CV_Lucas_Assie_ATS.pdf">CV ATS (PDF)</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div class="band band-tinted">
+    <div class="wrap">
+      <section id="contact" class="reveal">
+        <div class="contact contact-card">
+          <div>
+            <p class="eyebrow">Échanger</p>
+            <h2>Parlons de mon projet</h2>
+            <p>Basé dans le <strong>Tarn (81)</strong> et titulaire du <strong>Permis B (véhiculé)</strong>, je suis disponible pour échanger au sujet d'un stage de fin d'études en Data et de mon projet de Master MIAGE.</p>
+            <div class="actions">
+              <a class="button" href="documents/CV_stage_LucasAssie.pdf" target="_blank" rel="noopener" download="CV_Lucas_Assie.pdf">Télécharger le CV classique (PDF)</a>
+              <a class="button-secondary" href="documents/CV_stage_ATS.pdf" target="_blank" rel="noopener" download="CV_Lucas_Assie_ATS.pdf">Télécharger le CV ATS (PDF)</a>
+            </div>
+          </div>
+          <div class="contact-links">
+            <div class="contact-item">
+              <span class="label">Courriel</span>
+              <div class="email-row"><a href="mailto:assie.lucas06@gmail.com">assie.lucas06@gmail.com</a><button type="button" class="copy-email-btn" data-email="assie.lucas06@gmail.com" aria-label="Copier l'adresse courriel">Copier</button><span id="copy-status" class="visually-hidden" aria-live="polite"></span></div>
+            </div>
+            <div class="contact-item">
+              <span class="label">Localisation &amp; mobilité</span>
+              <span>Tarn (81) · Permis B - Voiture</span>
+            </div>
+            <div class="contact-item">
+              <span class="label">Liens professionnels</span>
+              <a href="https://www.linkedin.com/in/lucas-assi%C3%A9" target="_blank" rel="noopener">Mon profil LinkedIn</a><br>
+              <a href="https://git-castres.iut-tlse3.fr/ssl5349a/sae_ia_lucas_assie.git" target="_blank" rel="noopener">Mon dépôt Git universitaire</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span>Lucas Assié · Portfolio BUT Informatique (Parcours AGED)</span>
+    <span>Dernière mise à jour : Novembre 2026</span>
+    <a class="back-to-top" href="#">Haut de page &uarr;</a>
+  </div>
+</footer>
+</body>
+</html>

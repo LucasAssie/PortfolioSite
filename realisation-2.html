@@ -1,0 +1,268 @@
+﻿<!doctype html>
+<html lang="fr" data-theme="nord">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<script>
+try {
+  var t = localStorage.getItem("theme");
+  if (t === "business" || t === "nord") {
+    document.documentElement.setAttribute("data-theme", t);
+    document.querySelector('meta[name="color-scheme"]').content = (t === "business") ? "dark" : "light";
+  }
+} catch (e) {}
+</script>
+<meta name="description" content="Réalisation 02 (C5 Niveau 3) de Lucas Assié : Pilotage itératif Agile et intégration d'un modèle d'infrastructure Cloud AWS CDK dans le SI d'Airbus.">
+<title>Pilotage itératif et intégration Cloud dans le SI · C5 · Portfolio Lucas Assié</title>
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Réalisation C5 · Pilotage itératif & Cloud | Lucas Assié">
+<meta property="og:description" content="Compétence C5 (Conduire, Niveau 3) : Scrum, Kanban/Jira, analyse d'impact IaC (npx cdk diff) et 60 règles de conformité cscp-rds.">
+<meta property="og:image" content="images/photoLucas.jpeg">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="index.html">Lucas Assié<span>.</span></a>
+    <button hidden class="menu-toggle" aria-expanded="false" aria-controls="navigation" type="button">Menu</button>
+    <nav id="navigation" aria-label="Navigation principale">
+      <a href="index.html#profil">Profil</a>
+      <a href="index.html#realisations">Réalisations</a>
+      <a href="index.html#competences">Compétences</a>
+      <a href="index.html#parcours">Parcours</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <label class="swap swap-rotate" aria-label="Basculer entre le thème clair et le thème sombre">
+      <!-- this hidden checkbox controls the state -->
+      <input type="checkbox" class="theme-controller" value="business" />
+
+      <!-- sun icon -->
+      <svg
+        class="swap-off h-10 w-10 fill-current"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24">
+        <path
+          d="M5.64,17l-.71.71a1,1,0,0,0,0,1.41,1,1,0,0,0,1.41,0l.71-.71A1,1,0,0,0,5.64,17ZM5,12a1,1,0,0,0-1-1H3a1,1,0,0,0,0,2H4A1,1,0,0,0,5,12Zm7-7a1,1,0,0,0,1-1V3a1,1,0,0,0-2,0V4A1,1,0,0,0,12,5ZM5.64,7.05a1,1,0,0,0,.7.29,1,1,0,0,0,.71-.29,1,1,0,0,0,0-1.41l-.71-.71A1,1,0,0,0,4.93,6.34Zm12,.29a1,1,0,0,0,.7-.29l.71-.71a1,1,0,1,0-1.41-1.41L17,5.64a1,1,0,0,0,0,1.41A1,1,0,0,0,17.66,7.34ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm-9,8a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V20A1,1,0,0,0,12,19ZM18.36,17A1,1,0,0,0,17,18.36l.71.71a1,1,0,0,0,1.41,0,1,1,0,0,0,0-1.41ZM12,6.5A5.5,5.5,0,1,0,17.5,12,5.51,5.51,0,0,0,12,6.5Zm0,9A3.5,3.5,0,1,1,15.5,12,3.5,3.5,0,0,1,12,15.5Z" />
+      </svg>
+
+      <!-- moon icon -->
+      <svg
+        class="swap-on h-10 w-10 fill-current"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24">
+        <path
+          d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Zm-9.5,6.69A8.14,8.14,0,0,1,7.08,5.22v.27A10.15,10.15,0,0,0,17.22,15.63a9.79,9.79,0,0,0,2.1-.22A8.11,8.11,0,0,1,12.14,19.73Z" />
+      </svg>
+    </label>
+  </div>
+</header>
+
+<main id="contenu">
+  <div class="hero-band">
+    <div class="wrap">
+      <div class="project-hero">
+        <a class="back-link" href="index.html#realisations">&larr; Retour aux réalisations</a>
+        <p class="eyebrow">Réalisation 02 · Compétence Conduire (C5 – Niveau 3) · Parcours AGED</p>
+        <h1>Pilotage itératif et intégration d'un modèle d'infrastructure Cloud dans le SI</h1>
+        <p class="lead">Pilotage en méthodes Agiles (Scrum &amp; Kanban) : de l'animation des rituels en SAÉ à l'intégration d'un socle AWS RDS réutilisable dans le système d'information d'Airbus.</p>
+
+        <div class="stack-strip" aria-label="Méthodes et outils mobilisés">
+          <span class="tag tag-accent">Scrum &amp; Kanban</span>
+          <span class="tag tag-accent">Jira</span>
+          <span class="tag tag-accent">AWS CDK (TypeScript)</span>
+          <span class="tag tag-accent">npx cdk diff</span>
+          <span class="tag">VPC &amp; IAM</span>
+          <span class="tag">Security by Design</span>
+          <span class="tag">cscp-rds</span>
+          <span class="tag">RootMe</span>
+        </div>
+
+        <div class="meta">
+          <div class="meta-item"><span class="label">Cadre</span><p>SAÉ (IUT) &amp; Stage Airbus</p></div>
+          <div class="meta-item"><span class="label">Période</span><p>S3 à S6 (Stage achevé en juin 2026)</p></div>
+          <div class="meta-item"><span class="label">Équipe</span><p>Projets 4–5 pers. &amp; « Security for Cloud »</p></div>
+          <div class="meta-item"><span class="label">Version fiche</span><p>S5 · Novembre 2026</p></div>
+        </div>
+
+        <div class="highlights" aria-label="Chiffres clés de la réalisation">
+          <div class="highlight-card">
+            <span class="highlight-val">100 %</span>
+            <span class="highlight-label">Des exigences du cahier des charges livrées et validées</span>
+          </div>
+          <div class="highlight-card">
+            <span class="highlight-val">npx cdk diff</span>
+            <span class="highlight-label">Analyse d'impact systématique avant mise à jour</span>
+          </div>
+          <div class="highlight-card">
+            <span class="highlight-val">Socle SI</span>
+            <span class="highlight-label">Modèle IaC réutilisable pour les équipes Airbus</span>
+          </div>
+        </div>
+
+        <nav class="page-toc" aria-label="Sommaire de la réalisation">
+          <span class="page-toc-label">Aller à :</span>
+          <a href="#contexte">Contexte</a>
+          <a href="#contribution">Contribution</a>
+          <a href="#demarche">Démarche</a>
+          <a href="#resultats">Résultats</a>
+          <a href="#preuves">Preuves</a>
+          <a href="#competences">Compétences</a>
+          <a href="#recul">Recul</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="reading">
+      <section id="contexte" class="reveal">
+        <p class="eyebrow">01</p>
+        <h2>Le contexte et le besoin</h2>
+        <p>Chez Airbus, le pôle <em>Security for Cloud</em> préparait la migration vers PostgreSQL sur AWS RDS sous les directives de <em>V Corporate Security</em> et les contraintes de <em>DI Digital Infrastructure &amp; Platforms</em>. Mon rôle intervenait en amont : concevoir, valider et documenter un modèle d'infrastructure réutilisable s'intégrant sans friction dans le SI existant (VPC interne, groupes de sécurité, IAM).</p>
+      </section>
+
+      <section id="contribution" class="reveal">
+        <p class="eyebrow">02</p>
+        <h2>Ma contribution personnelle</h2>
+        <div class="two-col-text">
+          <div class="context-card">
+            <h3>En SAÉ à l'IUT</h3>
+            <p>Pilotage opérationnel en simulations Scrum : animation des <em>sprint meetings</em>, découpage du backlog et suivi des délais avec l'équipe.</p>
+          </div>
+          <div class="context-card">
+            <h3>En stage chez Airbus</h3>
+            <p>Structuration complète de la mission sous Jira en sous-tâches priorisées par criticité et livraison hebdomadaire d'incréments fonctionnels (code IaC, tests, documentations en anglais) alignés avec le Product Owner et le Scrum Master.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="demarche" class="reveal">
+        <p class="eyebrow">03</p>
+        <h2>Ma démarche et mes choix</h2>
+        <p>J'ai privilégié une approche itérative plutôt qu'un cycle en V : validation manuelle sur console AWS, automatisation progressive via AWS CDK (TypeScript), puis application des règles de sécurité. Chaque étape s'est appuyée sur les rituels Agiles (points tuteur hebdomadaires, revues de sprint, Kanban) et une analyse d'impact via <code>npx cdk diff</code> avant déploiement.</p>
+      </section>
+
+      <section id="resultats" class="reveal">
+        <p class="eyebrow">04</p>
+        <h2>Les résultats et leur vérification</h2>
+        <p><strong>100 % des exigences</strong> (sécurisation réseau, authentification IAM, 60 règles <code>cscp-rds</code>, guides de connectivité et maintenance) ont été livrées, testées en conditions réelles et validées en revue d'équipe. Le modèle sert désormais de socle de référence pour les équipes Airbus.</p>
+      </section>
+
+      <section id="preuves" class="reveal">
+        <p class="eyebrow">05</p>
+        <h2>Mes preuves commentées</h2>
+
+        <figure class="proof">
+          <h3>Preuve 1 · Extrait du tableau Kanban Jira d'Airbus</h3>
+          <div class="kanban" aria-label="Tableau Kanban Jira : In Progress, Review, Done">
+            <div class="kanban-col is-progress">
+              <p class="kanban-title"><span>In Progress</span><span class="kanban-count">2</span></p>
+              <div class="kanban-ticket">Refactoring of AWS cdk stack</div>
+              <div class="kanban-ticket">Assess database in real conditions</div>
+            </div>
+            <div class="kanban-col is-review">
+              <p class="kanban-title"><span>Review</span><span class="kanban-count">3</span></p>
+              <div class="kanban-ticket">Maintenance Documentation</div>
+              <div class="kanban-ticket">Connectivity Documentation</div>
+              <div class="kanban-ticket">AWS - RDS security standard</div>
+            </div>
+            <div class="kanban-col is-done">
+              <p class="kanban-title"><span>Done</span><span class="kanban-count">1</span></p>
+              <div class="kanban-ticket">Connecting AWS Lambda and RDS PostgreSQL</div>
+            </div>
+          </div>
+          <figcaption>Suivi des tickets sous Jira (Portfolio S4, p. 21 / Rapport de stage, p. 12).</figcaption>
+          <div class="proof-analysis">
+            <p>Cet extrait vérifie le découpage d'un projet complexe en sous-tâches granulaires avec niveaux de priorité, la gestion des flux de validation (<em>Review</em> avant <em>Done</em>) et la traçabilité de l'avancement.</p>
+            <details class="ac-details">
+              <summary>Lien avec le référentiel BUT (Conduire – Niveau 3 · AC / CE)</summary>
+              <p>Il met en évidence la compétence <strong>Conduire (Niveau 3)</strong> dans sa capacité à intégrer un projet informatique au sein du système d'information d'une organisation (<strong>AC35.02</strong>) et à adapter ce système d'information (<strong>AC35.03</strong>), en adoptant une démarche proactive, créative et critique (<strong>CE5.04</strong>) et en respectant les normes et standards de sécurité Airbus dès la conception selon le principe <em>Security by Design</em> (<strong>CE5.02</strong>).</p>
+            </details>
+          </div>
+        </figure>
+
+        <figure class="proof">
+          <h3>Preuve 2 · Procédure de vérification d'impact et de mise à jour</h3>
+          <div class="code-block">
+            <div class="code-head">
+              <span>Shell · Documentation de Maintenance</span>
+              <span>Portfolio S4, p. 14 · Rapport, Annexe 3.2</span>
+            </div>
+<pre><code>After that, you must execute the command: <span class="tok-kw">npx cdk diff</span>
+
+If the terminal show like that:
+
+[~] AWS::RDS::DBInstance Instance InstanceC1063A87
+ └─ [~] DBInstanceClass &lt;- <span class="tok-warn">requires replacement or destroy</span>
+
+<span class="tok-warn">Do not deploy the upgrade.</span> The database will be destroy and rebuild.
+You will loose all of your data.</code></pre>
+          </div>
+          <figcaption>Extrait de la procédure opérationnelle rédigée en anglais pour prévenir toute perte de données lors d'une montée de version.</figcaption>
+          <div class="proof-analysis">
+            <p>Cette procédure vérifie l'anticipation des risques opérationnels, techniques et économiques liés à l'évolution d'un SI en production (prévention de perte de données lors d'une montée de version majeure PostgreSQL).</p>
+            <details class="ac-details">
+              <summary>Lien avec le référentiel BUT (Conduire – Niveau 3 · AC / CE)</summary>
+              <p>Elle illustre la compétence <strong>Conduire (Niveau 3)</strong> en mesurant les impacts économiques, sociétaux et technologiques d'un projet informatique (<strong>AC35.01</strong>) tout en adaptant le système d'information en sécurité (<strong>AC35.03</strong>), dans une logique de gestion éthique, responsable, durable et interculturelle (<strong>CE5.03</strong>) appuyée sur une communication opérationnelle efficace et rédigée en anglais pour les équipes internationales (<strong>CE5.01</strong>).</p>
+            </details>
+          </div>
+        </figure>
+      </section>
+
+      <section id="competences" class="reveal">
+        <p class="eyebrow">06</p>
+        <h2>Les compétences démontrées</h2>
+        <div class="mapping">
+          <h3>C5 – Conduire un projet (Niveau 3 atteint)</h3>
+          <p>Du pilotage Scrum à l'IUT à l'intégration d'un modèle IaC AWS RDS dans le SI d'Airbus sous Jira et Kanban, j'ai atteint le <strong>Niveau 3</strong> de la compétence <strong>Conduire</strong> : concevoir et intégrer un projet SI selon une démarche <em>Security by Design</em> maîtrisant les risques et les coûts.</p>
+          <details class="ac-details">
+            <summary>Détail complet des apprentissages critiques (AC) et composantes essentielles (CE)</summary>
+            <p>Le <strong>Niveau 3</strong> (<em>Participer à la conception et à la mise en œuvre d'un projet système d'information</em>) s'appuie sur la mesure des impacts technologiques, opérationnels et coûts Cloud du passage DynamoDB vers RDS (<strong>AC35.01</strong>), l'intégration du modèle IaC dans l'écosystème VPC/IAM d'Airbus via Jira/Agile (<strong>AC35.02</strong>) et l'adaptation du SI aux exigences <em>Security by Design</em> sans interruption ni perte de données grâce à <code>npx cdk diff</code> (<strong>AC35.03</strong>). Ce pilotage garantit une communication structurée par tickets et documentations normées en anglais (<strong>CE5.01</strong>), le respect strict des normes internes <code>cscp-rds</code> et de la gouvernance sécurité (<strong>CE5.02</strong>), une conduite responsable et durable de l'infrastructure (<strong>CE5.03</strong>) et une démarche proactive de recherche de failles via RootMe et de refactoring du code (<strong>CE5.04</strong>).</p>
+          </details>
+        </div>
+      </section>
+
+      <section id="recul" class="reveal">
+        <p class="eyebrow">07</p>
+        <h2>Mon recul et ma progression</h2>
+        <div class="recul-grid">
+          <div class="recul-card">
+            <h3>Ce que j'ai appris</h3>
+            <p>Compréhension de l'insertion d'un projet technique dans la gouvernance d'une grande organisation, en articulant équipes d'infrastructure, de sécurité et de développement sous cadre Agile.</p>
+          </div>
+          <div class="recul-card">
+            <h3>Difficulté rencontrée &amp; traitement</h3>
+            <p>Sans expérience préalable sur AWS et l'IaC, l'estimation des charges était difficile. Des points hebdomadaires avec mon tuteur et le découpage en sous-tâches Jira courtes et vérifiables ont permis d'y remédier.</p>
+          </div>
+          <div class="recul-card">
+            <h3>Axes d'amélioration</h3>
+            <p>Formaliser plus tôt une matrice de risques dès le cadrage afin de mieux anticiper les impacts des choix d'architecture (ex. Multi-AZ, taille d'instances).</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="actions">
+        <a class="button-secondary" href="realisation-1.html">&larr; Réalisation précédente : Gérer (C4)</a>
+        <a class="button-secondary" href="realisation-3.html">Réalisation suivante : Collaborer (C6) &rarr;</a>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span>Lucas Assié · Portfolio BUT Informatique (Parcours AGED)</span>
+    <span>Fiche C5 · Mise à jour : Novembre 2026</span>
+    <a class="back-to-top" href="#">Haut de page &uarr;</a>
+  </div>
+</footer>
+</body>
+</html>

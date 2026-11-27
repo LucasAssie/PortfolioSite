@@ -1,0 +1,335 @@
+﻿<!doctype html>
+<html lang="fr" data-theme="nord">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<script>
+try {
+  var t = localStorage.getItem("theme");
+  if (t === "business" || t === "nord") {
+    document.documentElement.setAttribute("data-theme", t);
+    document.querySelector('meta[name="color-scheme"]').content = (t === "business") ? "dark" : "light";
+  }
+} catch (e) {}
+</script>
+<meta name="description" content="Réalisation 03 (C6 Niveau 3) de Lucas Assié : Collaboration, partage de connaissances et conduite du changement au sein d'une équipe informatique internationale chez Airbus.">
+<title>Collaboration et conduite du changement à l'international · C6 · Portfolio Lucas Assié</title>
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Réalisation C6 · Collaboration internationale | Lucas Assié">
+<meta property="og:description" content="Compétence C6 (Collaborer, Niveau 3) : Coordination en SAÉ, Nuit de l'Informatique et intégration dans une équipe Airbus France–Inde–Allemagne.">
+<meta property="og:image" content="images/photoLucas.jpeg">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="index.html">Lucas Assié<span>.</span></a>
+    <button hidden class="menu-toggle" aria-expanded="false" aria-controls="navigation" type="button">Menu</button>
+    <nav id="navigation" aria-label="Navigation principale">
+      <a href="index.html#profil">Profil</a>
+      <a href="index.html#realisations">Réalisations</a>
+      <a href="index.html#competences">Compétences</a>
+      <a href="index.html#parcours">Parcours</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <label class="swap swap-rotate" aria-label="Basculer entre le thème clair et le thème sombre">
+      <!-- this hidden checkbox controls the state -->
+      <input type="checkbox" class="theme-controller" value="business" />
+
+      <!-- sun icon -->
+      <svg
+        class="swap-off h-10 w-10 fill-current"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24">
+        <path
+          d="M5.64,17l-.71.71a1,1,0,0,0,0,1.41,1,1,0,0,0,1.41,0l.71-.71A1,1,0,0,0,5.64,17ZM5,12a1,1,0,0,0-1-1H3a1,1,0,0,0,0,2H4A1,1,0,0,0,5,12Zm7-7a1,1,0,0,0,1-1V3a1,1,0,0,0-2,0V4A1,1,0,0,0,12,5ZM5.64,7.05a1,1,0,0,0,.7.29,1,1,0,0,0,.71-.29,1,1,0,0,0,0-1.41l-.71-.71A1,1,0,0,0,4.93,6.34Zm12,.29a1,1,0,0,0,.7-.29l.71-.71a1,1,0,1,0-1.41-1.41L17,5.64a1,1,0,0,0,0,1.41A1,1,0,0,0,17.66,7.34ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm-9,8a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V20A1,1,0,0,0,12,19ZM18.36,17A1,1,0,0,0,17,18.36l.71.71a1,1,0,0,0,1.41,0,1,1,0,0,0,0-1.41ZM12,6.5A5.5,5.5,0,1,0,17.5,12,5.51,5.51,0,0,0,12,6.5Zm0,9A3.5,3.5,0,1,1,15.5,12,3.5,3.5,0,0,1,12,15.5Z" />
+      </svg>
+
+      <!-- moon icon -->
+      <svg
+        class="swap-on h-10 w-10 fill-current"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24">
+        <path
+          d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Zm-9.5,6.69A8.14,8.14,0,0,1,7.08,5.22v.27A10.15,10.15,0,0,0,17.22,15.63a9.79,9.79,0,0,0,2.1-.22A8.11,8.11,0,0,1,12.14,19.73Z" />
+      </svg>
+    </label>
+  </div>
+</header>
+
+<main id="contenu">
+  <div class="hero-band">
+    <div class="wrap">
+      <div class="project-hero">
+        <a class="back-link" href="index.html#realisations">&larr; Retour aux réalisations</a>
+        <p class="eyebrow">Réalisation 03 · Compétence Collaborer (C6 – Niveau 3) · Parcours AGED</p>
+        <h1>Collaboration, partage de connaissances et conduite du changement au sein d'une équipe informatique internationale</h1>
+        <p class="lead">De la coordination étudiante (SAÉ, Nuit de l'Informatique 2026) au leadership technique et documentaire en anglais dans une équipe Airbus répartie entre France, Inde et Allemagne.</p>
+
+        <div class="stack-strip" aria-label="Compétences transverses et pratiques">
+          <span class="tag tag-accent">Équipe internationale</span>
+          <span class="tag tag-accent">Anglais technique</span>
+          <span class="tag tag-accent">Conduite du changement</span>
+          <span class="tag tag-accent">Revue technique</span>
+          <span class="tag">Knowledge Share</span>
+          <span class="tag">Jira Review</span>
+          <span class="tag">Architecture réseau</span>
+          <span class="tag">Nuit de l'Info 2026</span>
+        </div>
+
+        <div class="meta">
+          <div class="meta-item"><span class="label">Cadre</span><p>SAÉ, Nuit de l'Info &amp; Stage Airbus</p></div>
+          <div class="meta-item"><span class="label">Période</span><p>S3 à S6 (Stage achevé en juin 2026)</p></div>
+          <div class="meta-item"><span class="label">Équipe</span><p>4–5 étudiants &amp; Airbus (FR / IN / DE)</p></div>
+          <div class="meta-item"><span class="label">Version fiche</span><p>S5 · Novembre 2026</p></div>
+        </div>
+
+        <div class="highlights" aria-label="Chiffres clés de la réalisation">
+          <div class="highlight-card">
+            <span class="highlight-val">3 pays</span>
+            <span class="highlight-label">Coordination quotidienne France, Inde et Allemagne</span>
+          </div>
+          <div class="highlight-card">
+            <span class="highlight-val">30 min</span>
+            <span class="highlight-label">Revue technique animée en anglais (démo + schémas)</span>
+          </div>
+          <div class="highlight-card">
+            <span class="highlight-val">2 guides</span>
+            <span class="highlight-label">Documentations de référence (Connectivité &amp; Maintenance)</span>
+          </div>
+        </div>
+
+        <nav class="page-toc" aria-label="Sommaire de la réalisation">
+          <span class="page-toc-label">Aller à :</span>
+          <a href="#contexte">Contexte</a>
+          <a href="#contribution">Contribution</a>
+          <a href="#demarche">Démarche</a>
+          <a href="#resultats">Résultats</a>
+          <a href="#preuves">Preuves</a>
+          <a href="#competences">Compétences</a>
+          <a href="#recul">Recul</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="reading">
+      <section id="contexte" class="reveal">
+        <p class="eyebrow">01</p>
+        <h2>Le contexte et le besoin</h2>
+        <p>Au sein du département <em>Security for Cloud</em> d'Airbus, j'ai intégré une équipe multiculturelle répartie sur trois pays (France, Inde, Allemagne) pour préparer l'adoption de PostgreSQL sur AWS RDS par les futures équipes de développement : coordination fluide à distance et transfert de compétences clair.</p>
+      </section>
+
+      <section id="contribution" class="reveal">
+        <p class="eyebrow">02</p>
+        <h2>Ma contribution personnelle</h2>
+        <div class="two-col-text">
+          <div class="context-card">
+            <h3>En SAÉ &amp; Nuit de l'Informatique 2026</h3>
+            <p>Coordination de la répartition des tâches techniques et cohérence des livrables documentaires au sein de groupes de 4 à 5 étudiants.</p>
+          </div>
+          <div class="context-card">
+            <h3>En stage chez Airbus</h3>
+            <p>Rituels quotidiens et hebdomadaires en anglais technique, animation d'une <strong>revue technique de 30 minutes en anglais</strong> (6e semaine, démo en direct et schémas) et rédaction de deux guides de référence (<em>Connectivité</em> et <em>Maintenance</em>).</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="demarche" class="reveal">
+        <p class="eyebrow">03</p>
+        <h2>Ma démarche et mes choix</h2>
+        <p>Pour surmonter la distance avec l'Inde et l'Allemagne, j'ai privilégié une communication visuelle et synthétique (schémas de flux et groupes de sécurité) et inscrit chaque livrable dans une boucle de revue continue (<em>Review</em> sur Jira) avec les experts sécurité et Cloud.</p>
+      </section>
+
+      <section id="resultats" class="reveal">
+        <p class="eyebrow">04</p>
+        <h2>Les résultats et leur vérification</h2>
+        <p>Intégration pleinement réussie : l'ensemble des livrables (code IaC standardisé, diagrammes d'architecture et documentations techniques en anglais) a été validé par mon tuteur et les ingénieurs du service, garantissant la transmissibilité du projet.</p>
+      </section>
+
+      <section id="preuves" class="reveal">
+        <p class="eyebrow">05</p>
+        <h2>Mes preuves commentées</h2>
+
+        <figure class="proof">
+          <h3>Preuve 1 · Extrait du planning hebdomadaire de réunions d'équipe chez Airbus</h3>
+          <div class="schedule-grid" aria-label="Agenda type d'une semaine chez Airbus">
+            <div class="schedule-day">
+              <h4>Lundi</h4>
+              <ul>
+                <li><span class="schedule-time">10h30</span> Point Stage</li>
+                <li><span class="schedule-time">11h00–11h45</span> Platform backlog refinement</li>
+                <li>Cross product&hellip;</li>
+              </ul>
+            </div>
+            <div class="schedule-day">
+              <h4>Mardi</h4>
+              <ul>
+                <li><span class="schedule-time">9h–11h</span> Quality Moonshot - Stop and Fix/Think session FR</li>
+                <li><span class="schedule-time">11h–12h</span> PrismaCloud - Airbus</li>
+                <li><span class="schedule-time">14h–15h</span> IaC</li>
+              </ul>
+            </div>
+            <div class="schedule-day">
+              <h4>Mercredi</h4>
+              <ul>
+                <li><span class="schedule-time">10h–10h45</span> Dev Touch Point #2</li>
+                <li>CloudSec bi&hellip;</li>
+                <li><span class="schedule-time">11h–12h</span> SbD Knowledge Share</li>
+                <li>[PAINT] overview&hellip;</li>
+              </ul>
+            </div>
+            <div class="schedule-day">
+              <h4>Jeudi</h4>
+              <ul>
+                <li>Cross product Connect</li>
+              </ul>
+            </div>
+          </div>
+          <figcaption>Agenda type d'une semaine comportant une dizaine de points de synchronisation d'équipe en anglais (Portfolio S4, p. 20).</figcaption>
+          <div class="proof-analysis">
+            <p>Cet agenda atteste de mon insertion active dans les instances de gouvernance, de partage de veille (<em>PrismaCloud</em>, <em>IaC</em>) et de coordination transverse d'une équipe informatique d'entreprise.</p>
+            <details class="ac-details">
+              <summary>Lien avec le référentiel BUT (Collaborer – Niveau 3 · AC / CE)</summary>
+              <p>Il démontre l'atteinte de la compétence <strong>Collaborer (Niveau 3)</strong> à travers l'organisation et le partage d'une veille technologique et informationnelle (<strong>AC36.01</strong>) ainsi que l'accompagnement du management de projet informatique (<strong>AC36.04</strong>), en inscrivant ma démarche au sein d'une équipe pluridisciplinaire (<strong>CE6.01</strong>) et en développant une communication efficace et collaborative (<strong>CE6.04</strong>).</p>
+            </details>
+          </div>
+        </figure>
+
+        <figure class="proof">
+          <h3>Preuve 2 · Schéma de connectivité et légende pédagogique des groupes de sécurité AWS</h3>
+          <div class="diagram-wrap">
+            <svg viewBox="0 0 760 270" role="img" aria-labelledby="sg-diagram-title sg-diagram-desc">
+              <title id="sg-diagram-title">Schéma de connectivité des Security Groups AWS</title>
+              <desc id="sg-diagram-desc">Flux réseau autorisés entre SGEC2, SGLambdaTrigger, SGLambdaDB et SGPostgreSQL avec règles INGRESS TCP PostgreSQL et EGRESS HTTPS 443.</desc>
+              <defs>
+                <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8" />
+                </marker>
+                <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#047857" />
+                </marker>
+                <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c" />
+                </marker>
+              </defs>
+
+              <!-- Zone VPC Privée -->
+              <rect x="14" y="14" width="732" height="242" rx="14" fill="#ffffff" stroke="#94a3b8" stroke-dasharray="6 4" stroke-width="1.5" />
+              <text x="30" y="38" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#475569">VPC INTERNE AIRBUS · ISOLATION DES FLUX PAR SECURITY GROUPS</text>
+
+              <!-- SGEC2 -->
+              <g class="sg-node">
+                <rect x="34" y="62" width="165" height="66" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" />
+                <text x="116" y="88" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#0f2234">SGEC2</text>
+                <text x="116" y="109" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#1e40af">Poste / Instance cliente</text>
+              </g>
+
+              <!-- SGLambdaDB -->
+              <g class="sg-node">
+                <rect x="285" y="62" width="180" height="66" rx="10" fill="#d1fae5" stroke="#047857" stroke-width="2" />
+                <text x="375" y="88" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#0f2234">SGLambdaDB</text>
+                <text x="375" y="109" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#065f46">Lambda d'interrogation</text>
+              </g>
+
+              <!-- SGLambdaTrigger -->
+              <g class="sg-node">
+                <rect x="285" y="166" width="180" height="66" rx="10" fill="#ede9fe" stroke="#6d28d9" stroke-width="2" />
+                <text x="375" y="192" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#0f2234">SGLambdaTrigger</text>
+                <text x="375" y="213" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#5b21b6">Lambda d'audit (Trigger)</text>
+              </g>
+
+              <!-- SGPostgreSQL -->
+              <g class="sg-node">
+                <rect x="548" y="106" width="178" height="86" rx="10" fill="#ffedd5" stroke="#c2410c" stroke-width="2.2" />
+                <text x="637" y="136" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0f2234">SGPostgreSQL</text>
+                <text x="637" y="156" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#9a3412">INGRESS : TCP PostgreSQL</text>
+                <text x="637" y="174" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#9a3412">EGRESS : HTTPS 443</text>
+              </g>
+
+              <!-- Flèches -->
+              <line x1="199" y1="95" x2="279" y2="95" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arrow-blue)" />
+              <text x="239" y="85" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#1d4ed8">Appel IAM</text>
+
+              <line x1="465" y1="95" x2="542" y2="132" stroke="#047857" stroke-width="2.2" marker-end="url(#arrow-teal)" />
+              <text x="508" y="95" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#047857">TCP PGSQL</text>
+
+              <line x1="548" y1="168" x2="471" y2="196" stroke="#c2410c" stroke-width="2.2" marker-end="url(#arrow-amber)" />
+              <text x="517" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#c2410c">HTTPS 443</text>
+            </svg>
+            <div class="diagram-legend">
+              <span class="legend-item"><span class="legend-dot" style="background:#1d4ed8"></span>SGEC2 : accès client contrôlé</span>
+              <span class="legend-item"><span class="legend-dot" style="background:#047857"></span>SGLambdaDB : interrogation serverless RDS</span>
+              <span class="legend-item"><span class="legend-dot" style="background:#6d28d9"></span>SGLambdaTrigger : audit automatisé sur événement</span>
+              <span class="legend-item"><span class="legend-dot" style="background:#c2410c"></span>SGPostgreSQL : port TCP PostgreSQL en entrée, HTTPS 443 en sortie</span>
+            </div>
+          </div>
+          <figcaption>Diagramme architectural formalisant les flux autorisés (INGRESS / EGRESS) et les règles d'isolation (Portfolio S4, p. 15 / Rapport, Annexe 4).</figcaption>
+          <div class="proof-analysis">
+            <p>Ce diagramme vérifie ma capacité à vulgariser, formaliser et transmettre une architecture technique complexe afin d'accompagner les collaborateurs dans l'appropriation de la nouvelle solution Cloud.</p>
+            <details class="ac-details">
+              <summary>Lien avec le référentiel BUT (Collaborer – Niveau 3 · AC / CE)</summary>
+              <p>Il illustre la compétence <strong>Collaborer (Niveau 3)</strong> en guidant la conduite du changement informatique au sein d'une organisation (<strong>AC36.03</strong>) tout en partageant une veille technologique et informationnelle structurée (<strong>AC36.01</strong>), ce qui permet d'accompagner concrètement la mise en œuvre des évolutions informatiques (<strong>CE6.02</strong>) grâce à une communication claire et collaborative (<strong>CE6.04</strong>).</p>
+            </details>
+          </div>
+        </figure>
+      </section>
+
+      <section id="competences" class="reveal">
+        <p class="eyebrow">06</p>
+        <h2>Les compétences démontrées</h2>
+        <div class="mapping">
+          <h3>C6 – Collaborer au sein d'une équipe informatique (Niveau 3 atteint)</h3>
+          <p>En passant de groupes étudiants à une équipe internationale chez Airbus (France, Inde, Allemagne), j'ai atteint le <strong>Niveau 3</strong> de la compétence <strong>Collaborer</strong> à travers un rôle de leadership technique et documentaire en anglais : animation de revues techniques, partage de veille et conduite du changement.</p>
+          <details class="ac-details">
+            <summary>Détail complet des apprentissages critiques (AC) et composantes essentielles (CE)</summary>
+            <p>Le <strong>Niveau 3</strong> (<em>Manager une équipe informatique</em>) est démontré par ma participation active aux sessions <em>Knowledge Share</em>, PrismaCloud et IaC et par la restitution documentaire (<strong>AC36.01</strong>), l'accompagnement de la transition vers PostgreSQL/IaC via des guides et schémas standardisés (<strong>AC36.03</strong>), et la contribution au management de projet via les rituels Agiles et revues de sprint (<strong>AC36.04</strong>). Cette collaboration s'inscrit au sein d'une équipe pluridisciplinaire et internationale (<strong>CE6.01</strong>), accompagne concrètement les évolutions d'infrastructure (<strong>CE6.02</strong>) et s'appuie sur une communication rigoureuse en anglais, une capacité de synthèse et une écoute active (<strong>CE6.04</strong>).</p>
+          </details>
+        </div>
+      </section>
+
+      <section id="recul" class="reveal">
+        <p class="eyebrow">07</p>
+        <h2>Mon recul et ma progression</h2>
+        <div class="recul-grid">
+          <div class="recul-card">
+            <h3>Ce que j'ai appris</h3>
+            <p>Passage de petits groupes étudiants (SAÉ, Nuit de l'Informatique 2026) à une équipe internationale : écoute active, esprit de synthèse et communication en anglais technique.</p>
+          </div>
+          <div class="recul-card">
+            <h3>Difficulté rencontrée &amp; traitement</h3>
+            <p>La langue technique en visio et les créneaux horaires restreints avec l'Inde compliquaient les échanges informels. L'envoi préalable de schémas visuels et de comptes rendus concis a fluidifié les réunions.</p>
+          </div>
+          <div class="recul-card">
+            <h3>Axes d'amélioration</h3>
+            <p>Renforcer ma fluidité orale spontanée en anglais et développer les volets économie de l'innovation numérique (<strong>AC36.02</strong>) et cadrage juridique collectif (<strong>CE6.03</strong>) sur de futurs projets.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="actions">
+        <a class="button-secondary" href="realisation-2.html">&larr; Réalisation précédente : Conduire (C5)</a>
+        <a class="button" href="index.html#realisations">Toutes mes réalisations</a>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span>Lucas Assié · Portfolio BUT Informatique (Parcours AGED)</span>
+    <span>Fiche C6 · Mise à jour : Novembre 2026</span>
+    <a class="back-to-top" href="#">Haut de page &uarr;</a>
+  </div>
+</footer>
+</body>
+</html>

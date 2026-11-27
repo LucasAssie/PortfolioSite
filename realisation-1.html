@@ -1,0 +1,322 @@
+﻿<!doctype html>
+<html lang="fr" data-theme="nord">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<script>
+try {
+  var t = localStorage.getItem("theme");
+  if (t === "business" || t === "nord") {
+    document.documentElement.setAttribute("data-theme", t);
+    document.querySelector('meta[name="color-scheme"]').content = (t === "business") ? "dark" : "light";
+  }
+} catch (e) {}
+</script>
+<meta name="description" content="Réalisation 01 (C4 Niveau 3) de Lucas Assié : Gestion de bases de données locales et Cloud PostgreSQL sur AWS RDS chez Airbus.">
+<title>Gestion de bases de données (Local &amp; Cloud) · C4 · Portfolio Lucas Assié</title>
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Réalisation C4 · Gestion de bases de données | Lucas Assié">
+<meta property="og:description" content="Compétence C4 (Gérer, Niveau 3) : BioTrace LIMS, Alteryx, Tableau et migration DynamoDB vers PostgreSQL sur AWS RDS chez Airbus.">
+<meta property="og:image" content="images/photoLucas.jpeg">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="index.html">Lucas Assié<span>.</span></a>
+    <button hidden class="menu-toggle" aria-expanded="false" aria-controls="navigation" type="button">Menu</button>
+    <nav id="navigation" aria-label="Navigation principale">
+      <a href="index.html#profil">Profil</a>
+      <a href="index.html#realisations">Réalisations</a>
+      <a href="index.html#competences">Compétences</a>
+      <a href="index.html#parcours">Parcours</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <label class="swap swap-rotate" aria-label="Basculer entre le thème clair et le thème sombre">
+      <!-- this hidden checkbox controls the state -->
+      <input type="checkbox" class="theme-controller" value="business" />
+
+      <!-- sun icon -->
+      <svg
+        class="swap-off h-10 w-10 fill-current"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24">
+        <path
+          d="M5.64,17l-.71.71a1,1,0,0,0,0,1.41,1,1,0,0,0,1.41,0l.71-.71A1,1,0,0,0,5.64,17ZM5,12a1,1,0,0,0-1-1H3a1,1,0,0,0,0,2H4A1,1,0,0,0,5,12Zm7-7a1,1,0,0,0,1-1V3a1,1,0,0,0-2,0V4A1,1,0,0,0,12,5ZM5.64,7.05a1,1,0,0,0,.7.29,1,1,0,0,0,.71-.29,1,1,0,0,0,0-1.41l-.71-.71A1,1,0,0,0,4.93,6.34Zm12,.29a1,1,0,0,0,.7-.29l.71-.71a1,1,0,1,0-1.41-1.41L17,5.64a1,1,0,0,0,0,1.41A1,1,0,0,0,17.66,7.34ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm-9,8a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V20A1,1,0,0,0,12,19ZM18.36,17A1,1,0,0,0,17,18.36l.71.71a1,1,0,0,0,1.41,0,1,1,0,0,0,0-1.41ZM12,6.5A5.5,5.5,0,1,0,17.5,12,5.51,5.51,0,0,0,12,6.5Zm0,9A3.5,3.5,0,1,1,15.5,12,3.5,3.5,0,0,1,12,15.5Z" />
+      </svg>
+
+      <!-- moon icon -->
+      <svg
+        class="swap-on h-10 w-10 fill-current"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24">
+        <path
+          d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Zm-9.5,6.69A8.14,8.14,0,0,1,7.08,5.22v.27A10.15,10.15,0,0,0,17.22,15.63a9.79,9.79,0,0,0,2.1-.22A8.11,8.11,0,0,1,12.14,19.73Z" />
+      </svg>
+    </label>
+  </div>
+</header>
+
+<main id="contenu">
+  <div class="hero-band">
+    <div class="wrap">
+      <div class="project-hero">
+        <a class="back-link" href="index.html#realisations">&larr; Retour aux réalisations</a>
+        <p class="eyebrow">Réalisation 01 · Compétence Gérer (C4 – Niveau 3) · Parcours AGED</p>
+        <h1>Gestion de bases de données (Local &amp; Cloud)</h1>
+        <p class="lead">Des bases locales à l'IUT à l'industrialisation d'une base PostgreSQL sécurisée sur Amazon RDS (AWS CDK &amp; Lambda) pour le pôle <em>Security for Cloud</em> d'Airbus.</p>
+
+        <div class="stack-strip" aria-label="Technologies mobilisées">
+          <span class="tag tag-accent">PostgreSQL</span>
+          <span class="tag tag-accent">Amazon RDS</span>
+          <span class="tag tag-accent">AWS CDK (TypeScript)</span>
+          <span class="tag tag-accent">AWS Lambda (Python)</span>
+          <span class="tag">PL/pgSQL</span>
+          <span class="tag">Jetons IAM</span>
+          <span class="tag">BioTrace LIMS</span>
+          <span class="tag">Alteryx &amp; Tableau</span>
+          <span class="tag">Twig</span>
+        </div>
+
+        <div class="meta">
+          <div class="meta-item"><span class="label">Cadre</span><p>SAÉ (IUT) &amp; Stage Airbus</p></div>
+          <div class="meta-item"><span class="label">Période</span><p>S3 à S6 (Stage achevé en juin 2026)</p></div>
+          <div class="meta-item"><span class="label">Équipe</span><p>Projets 4–5 pers. &amp; « Security for Cloud »</p></div>
+          <div class="meta-item"><span class="label">Version fiche</span><p>S5 · Novembre 2026</p></div>
+        </div>
+
+        <div class="highlights" aria-label="Chiffres clés de la réalisation">
+          <div class="highlight-card">
+            <span class="highlight-val">-85 %</span>
+            <span class="highlight-label">Temps de déploiement IaC (15 min &rarr; 7 min / &lt; 2 min)</span>
+          </div>
+          <div class="highlight-card">
+            <span class="highlight-val">60 règles</span>
+            <span class="highlight-label">Conformité interne <code>cscp-rds</code> &amp; RGPD</span>
+          </div>
+          <div class="highlight-card">
+            <span class="highlight-val">15 min</span>
+            <span class="highlight-label">Jetons IAM éphémères sans mot de passe statique</span>
+          </div>
+        </div>
+
+        <nav class="page-toc" aria-label="Sommaire de la réalisation">
+          <span class="page-toc-label">Aller à :</span>
+          <a href="#contexte">Contexte</a>
+          <a href="#contribution">Contribution</a>
+          <a href="#demarche">Démarche</a>
+          <a href="#resultats">Résultats</a>
+          <a href="#preuves">Preuves</a>
+          <a href="#competences">Compétences</a>
+          <a href="#recul">Recul</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="reading">
+      <section id="contexte" class="reveal">
+        <p class="eyebrow">01</p>
+        <h2>Le contexte et le besoin</h2>
+        <p>Chez Airbus (<em>Security for Cloud</em>), il fallait migrer d'un stockage NoSQL délégué (DynamoDB) vers une base relationnelle PostgreSQL sur AWS RDS standardisée et automatisée. L'enjeu était de reprendre le contrôle sur la structuration, la maintenance et la sécurité de données critiques, dans le respect des 60 règles internes (<code>cscp-rds</code>) et du RGPD.</p>
+      </section>
+
+      <section id="contribution" class="reveal">
+        <p class="eyebrow">02</p>
+        <h2>Ma contribution personnelle</h2>
+        <div class="two-col-text">
+          <div class="context-card">
+            <h3>En SAÉ à l'IUT</h3>
+            <p>Conception de schémas relationnels, administration PostgreSQL de <strong>BioTrace LIMS</strong> (pistes d'audit, contrôle d'accès) et flux décisionnels sous Alteryx (nettoyage) et Tableau (modélisation et restitution).</p>
+          </div>
+          <div class="context-card">
+            <h3>En stage chez Airbus</h3>
+            <p>Développement autonome du modèle <strong>AWS CDK (TypeScript)</strong> : authentification sans mot de passe par jetons IAM éphémères (15 min), rôles PostgreSQL restreints, deux fonctions AWS Lambda (Python) et un déclencheur PL/pgSQL d'audit.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="demarche" class="reveal">
+        <p class="eyebrow">03</p>
+        <h2>Ma démarche et mes choix</h2>
+        <p>Pour répondre aux contraintes d'éco-conception et de coûts Cloud, j'ai opté pour une architecture <strong>serverless</strong> (AWS Lambda Python exécutées à la demande, sans serveur actif en continu) et découpé l'IaC en trois modules (BDD, Lambdas, réseau/sécurité) afin d'isoler les mises à jour. À l'IUT, j'ai utilisé Alteryx et Twig pour nettoyer et restituer des données hétérogènes.</p>
+      </section>
+
+      <section id="resultats" class="reveal">
+        <p class="eyebrow">04</p>
+        <h2>Les résultats et leur vérification</h2>
+        <p>L'infrastructure PostgreSQL sur AWS RDS a été validée (chiffrement KMS, sous-réseaux privés, traçabilité IAM, conformité RGPD). La modularisation IaC a <strong>réduit le temps de déploiement de 85 %</strong> (15 min &rarr; 7 min en refonte majeure, &lt; 2 min en mise à jour mineure), avec validation par tests unitaires et d'intégration sur AWS Lambda.</p>
+      </section>
+
+      <section id="preuves" class="reveal">
+        <p class="eyebrow">05</p>
+        <h2>Mes preuves commentées</h2>
+
+        <figure class="proof">
+          <h3>Preuve 1 · Script Python d'authentification éphémère et d'interrogation</h3>
+          <div class="code-block">
+            <div class="code-head">
+              <span>Python · LambdaDB</span>
+              <span>Rapport de stage · Annexe 2, Script 1</span>
+            </div>
+<pre><code><span class="tok-cmt"># Génération d'un jeton IAM temporaire (valable 15 min) sans mot de passe statique</span>
+client = boto3.client(<span class="tok-str">'rds'</span>)
+token = client.generate_db_auth_token(
+    DBHostname=ENDPOINT, Port=PORT, DBUsername=USER, Region=REGION
+)
+conn = psycopg2.connect(
+    host=ENDPOINT, port=PORT, database=DBNAME, user=USER,
+    password=token, sslmode=<span class="tok-str">'verify-full'</span>, sslrootcert=SSL_ROOT_CERT
+)
+cur.execute(<span class="tok-str">"""SELECT * FROM orders LIMIT 10;"""</span>)</code></pre>
+          </div>
+          <figcaption>Extrait du script Python exécuté dans la fonction AWS Lambda d'interrogation RDS.</figcaption>
+          <div class="proof-analysis">
+            <p>Cet extrait vérifie l'absence de mot de passe en dur, l'obligation du chiffrement SSL (<code>verify-full</code>) et l'exécution d'une requête de lecture via un profil utilisateur restreint (<code>db_user</code>).</p>
+            <details class="ac-details">
+              <summary>Lien avec le référentiel BUT (Gérer – Niveau 3 · AC / CE)</summary>
+              <p>Cette trace valide la compétence <strong>Gérer (Niveau 3)</strong> sur la préparation et l'extraction sécurisée des données pour l'exploitation (<strong>AC34.02</strong>) ainsi que la mise en production et l'optimisation du système de gestion de données de l'entreprise (<strong>AC34.04</strong>), tout en respectant les réglementations sur la vie privée et la protection des données personnelles par la conformité RGPD et le principe du moindre privilège (<strong>CE4.01</strong>).</p>
+            </details>
+          </div>
+        </figure>
+
+        <figure class="proof">
+          <h3>Preuve 2 · Trace JSON du déclencheur SQL et de la Lambda d'audit</h3>
+          <div class="code-block">
+            <div class="code-head">
+              <span>JSON · trigger_new_order</span>
+              <span>Portfolio S4, p. 10 · Rapport, Annexe 2, Script 2</span>
+            </div>
+<pre><code>NEW ORDER RECEIVED FROM POSTGRESQL
+{
+  <span class="tok-key">"id"</span>: <span class="tok-num">201</span>,
+  <span class="tok-key">"customer_id"</span>: <span class="tok-num">1</span>,
+  <span class="tok-key">"amount"</span>: <span class="tok-num">27565</span>,
+  <span class="tok-key">"status"</span>: <span class="tok-str">"pending"</span>
+}</code></pre>
+          </div>
+          <figcaption>Restitution structurée au format JSON produite à la suite d'un événement PostgreSQL <code>AFTER INSERT OR UPDATE</code>.</figcaption>
+          <div class="proof-analysis">
+            <p>Cette trace démontre la capture automatisée d'un événement d'insertion (<code>AFTER INSERT OR UPDATE</code>) dans PostgreSQL et sa restitution structurée au format JSON via une fonction Lambda déclenchée à la demande.</p>
+            <details class="ac-details">
+              <summary>Lien avec le référentiel BUT (Gérer – Niveau 3 · AC / CE)</summary>
+              <p>Elle atteste de la maîtrise de la compétence <strong>Gérer (Niveau 3)</strong> pour capturer et stocker des ensembles volumineux et complexes de données hétérogènes (<strong>AC34.01</strong>) et optimiser le système de gestion de données en production (<strong>AC34.04</strong>), dans le respect des enjeux économiques, sociétaux et écologiques grâce à une architecture <em>serverless</em> à la demande limitant la consommation énergétique (<strong>CE4.02</strong>) et en assurant la cohérence et la qualité des données (<strong>CE4.05</strong>).</p>
+            </details>
+          </div>
+        </figure>
+        <figure class="proof">
+          <h3>Preuve 3 · Schéma du flux Data &amp; authentification éphémère (C4)</h3>
+          <div class="diagram-wrap">
+            <svg viewBox="0 0 760 220" role="img" aria-label="Schéma du flux de données entre Lambda Python, jeton IAM éphémère et AWS RDS PostgreSQL">
+              <rect x="14" y="14" width="732" height="192" rx="14" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 5"/>
+              <text x="30" y="38" font-size="11" font-weight="700" fill="#475569" letter-spacing="0.8">PIPELINE DATA &amp; ACCÈS SÉCURISÉ · DE LA SOURCE AU STOCKAGE RELATIONNEL</text>
+
+              <g class="sg-node">
+                <rect x="30" y="72" width="150" height="76" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+                <text x="105" y="103" text-anchor="middle" font-size="13" font-weight="700" fill="#0f2234">Sources Data</text>
+                <text x="105" y="123" text-anchor="middle" font-size="11" fill="#1d4ed8">DynamoDB / LIMS</text>
+              </g>
+
+              <g class="sg-node">
+                <rect x="225" y="72" width="155" height="76" rx="10" fill="#ecfdf5" stroke="#047857" stroke-width="2"/>
+                <text x="302" y="103" text-anchor="middle" font-size="13" font-weight="700" fill="#0f2234">LambdaDB (Python)</text>
+                <text x="302" y="123" text-anchor="middle" font-size="11" fill="#047857">Boto3 · Jeton IAM 15 min</text>
+              </g>
+
+              <g class="sg-node">
+                <rect x="425" y="72" width="160" height="76" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+                <text x="505" y="103" text-anchor="middle" font-size="13" font-weight="700" fill="#0f2234">AWS RDS PostgreSQL</text>
+                <text x="505" y="123" text-anchor="middle" font-size="11" fill="#c2410c">SSL verify-full · Trigger</text>
+              </g>
+
+              <g class="sg-node">
+                <rect x="625" y="72" width="105" height="76" rx="10" fill="#f5f3ff" stroke="#6d28d9" stroke-width="2"/>
+                <text x="677" y="103" text-anchor="middle" font-size="13" font-weight="700" fill="#0f2234">Audit &amp; BI</text>
+                <text x="677" y="123" text-anchor="middle" font-size="11" fill="#6d28d9">JSON / Tableau</text>
+              </g>
+
+              <defs>
+                <marker id="arr-c4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                  <path d="M0,0 L8,4 L0,8 Z" fill="#475569"/>
+                </marker>
+              </defs>
+              <line x1="180" y1="110" x2="222" y2="110" stroke="#475569" stroke-width="2" marker-end="url(#arr-c4)"/>
+              <line x1="380" y1="110" x2="422" y2="110" stroke="#475569" stroke-width="2" marker-end="url(#arr-c4)"/>
+              <line x1="585" y1="110" x2="622" y2="110" stroke="#475569" stroke-width="2" marker-end="url(#arr-c4)"/>
+            </svg>
+          </div>
+          <div class="diagram-legend" aria-label="Légende du flux de données">
+            <span class="legend-item"><span class="legend-dot" style="background:#1d4ed8"></span>Sources hétérogènes</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#047857"></span>Extraction &amp; jeton IAM éphémère</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#c2410c"></span>Base relationnelle chiffrée (SSL)</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#6d28d9"></span>Restitution JSON &amp; visualisation</span>
+          </div>
+          <figcaption>Architecture synthétique du flux de données sécurisé entre l'extraction Python, l'authentification IAM et PostgreSQL sur AWS RDS.</figcaption>
+          <div class="proof-analysis">
+            <p>Ce schéma met en perspective la chaîne complète de traitement de la donnée, depuis la migration de modèles hétérogènes jusqu'à l'exploitation sécurisée et auditée sous PostgreSQL.</p>
+            <details class="ac-details">
+              <summary>Lien avec le référentiel BUT (Gérer – Niveau 3 · AC / CE)</summary>
+              <p>Il synthétise la capacité à modéliser et administrer des données complexes (<strong>AC34.01</strong>), à automatiser leur extraction sécurisée (<strong>AC34.02</strong>) et à garantir leur intégrité et traçabilité en production (<strong>AC34.04</strong>, <strong>CE4.01</strong>, <strong>CE4.05</strong>).</p>
+            </details>
+          </div>
+        </figure>
+
+      </section>
+
+      <section id="competences" class="reveal">
+        <p class="eyebrow">06</p>
+        <h2>Les compétences démontrées</h2>
+        <div class="mapping">
+          <h3>C4 – Gérer des données de l'information (Niveau 3 atteint)</h3>
+          <p>En reliant les flux décisionnels menés à l'IUT et l'industrialisation de PostgreSQL sur AWS RDS chez Airbus, j'ai atteint le <strong>Niveau 3</strong> de la compétence <strong>Gérer</strong> : concevoir, sécuriser et optimiser un système de gestion de données d'entreprise conforme au RGPD et sobre énergétiquement.</p>
+          <details class="ac-details">
+            <summary>Détail complet des apprentissages critiques (AC) et composantes essentielles (CE)</summary>
+            <p>Le <strong>Niveau 3</strong> (<em>Administrer une base de données, concevoir et réaliser des systèmes d'informations décisionnels</em>) est atteint à travers la capture et le stockage structuré/JSON de données hétérogènes (<strong>AC34.01</strong>), l'extraction sécurisée sans mot de passe statique pour l'exploitation (<strong>AC34.02</strong>) et la mise en production optimisée réduisant de 85 % le temps de déploiement grâce à l'IaC modulaire (<strong>AC34.04</strong>). Cette démarche garantit la protection des données personnelles au sens du RGPD et le moindre privilège via des jetons IAM et rôles restreints (<strong>CE4.01</strong>), la sobriété énergétique et la maîtrise des coûts Cloud via le <em>serverless</em> et l'autoscaling (<strong>CE4.02</strong>), ainsi que la cohérence et la qualité des données au moyen du modèle relationnel et des 60 standards <code>cscp-rds</code> (<strong>CE4.05</strong>).</p>
+          </details>
+        </div>
+      </section>
+
+      <section id="recul" class="reveal">
+        <p class="eyebrow">07</p>
+        <h2>Mon recul et ma progression</h2>
+        <div class="recul-grid">
+          <div class="recul-card">
+            <h3>Ce que j'ai appris</h3>
+            <p>Passage de l'administration manuelle de bases locales (IUT) à l'industrialisation d'une base relationnelle Cloud sécurisée, automatisée par le code (IaC) et conforme aux exigences d'un grand groupe.</p>
+          </div>
+          <div class="recul-card">
+            <h3>Difficulté rencontrée &amp; traitement</h3>
+            <p>Intégrer 60 règles internes (<code>cscp-rds</code>) dans un fichier monolithique rendait les déploiements longs (15 min) et risqués. Le découpage en trois piles indépendantes (BDD, Lambdas, Sécurité/Réseau) a résolu le blocage.</p>
+          </div>
+          <div class="recul-card">
+            <h3>Axes d'amélioration</h3>
+            <p>Dans un futur système décisionnel (Master MIAGE), intégrer dès la conception des tests automatisés de montée en charge, de restauration (<em>Point-in-Time Recovery</em>) et des pipelines d'agrégation analytique.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <a class="button-secondary" href="realisation-2.html">Réalisation suivante : Conduire (C5) &rarr;</a>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span>Lucas Assié · Portfolio BUT Informatique (Parcours AGED)</span>
+    <span>Fiche C4 · Mise à jour : Novembre 2026</span>
+    <a class="back-to-top" href="#">Haut de page &uarr;</a>
+  </div>
+</footer>
+</body>
+</html>
